@@ -1,18 +1,37 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+```markdown
+# AI Attendance System - Frontend
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Overview
+This is the frontend for the AI-Powered Face Recognition Attendance System. Built with React and modern UI components.
 
-## React Compiler
+## ✨ Features
+- 🔐 JWT Authentication
+- 🤖 Real-time Face Recognition with Webcam
+- 📊 Interactive Dashboard with Charts
+- 📚 Class Material Management
+- 🎥 Previous Videos Library
+- 📈 Attendance Analytics
+- 📱 Fully Responsive Design
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## 🛠️ Tech Stack
+- **React.js** - UI framework
+- **face-api.js** - Face detection & recognition
+- **Recharts** - Data visualization
+- **React Router** - Navigation
+- **Axios** - API calls
+- **React Icons** - Icons
+- **Webcam** - Camera integration
 
-Note: This will impact Vite dev & build performances.
+## 📦 Installation
 
-## Expanding the ESLint configuration
+### Prerequisites
+- Node.js (v18+)
+- Backend server running
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Steps
+1. Clone the repository
+```bash
+git clone https://github.com/YOUR_USERNAME/ai-attendance-frontend.git
+cd ai-attendance-frontend
